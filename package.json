@@ -59,7 +59,7 @@
     "logging"
   ],
   "dependencies": {
-    "uuid": "8.3.1"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@hapi/hapi": "^20.0.1",
